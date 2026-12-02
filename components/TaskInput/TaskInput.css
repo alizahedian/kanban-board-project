@@ -1,0 +1,66 @@
+.task-input-container{
+    width: calc(100% - 40px);
+    height: fit-content;
+    position: relative;
+    padding: 5px 15px 0;
+}
+
+.task-titr-input{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 5px;
+    border: 1px solid;
+    border-color: var(--line-color);
+    outline: none;
+    background-color: var(--background-color);
+    color: var(--line-color);
+}
+
+.task-titr-error{
+    border-color: var(--error-color);
+}
+
+.task-data-input{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 5px;
+    resize: none;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    border: 1px solid;
+    border-color: var(--line-color);
+    outline: none;
+    background-color: var(--background-color);
+    color: var(--line-color);
+}
+
+.task-data-error{
+    border-color: var(--error-color);
+}
+
+.task-data-input::-webkit-scrollbar{
+    display: none;
+}
+
+.add-task-button-container{
+    display: flex;
+}
+
+.confirm-task-button, .cancel-task-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    outline: none;
+    background-color: transparent;
+    width: 100%;
+    border: none;
+    flex: 1;
+    transition: all 0.3s ease;
+}
+
+.confirm-task-button:hover, .cancel-task-button:hover{
+    background-color: var(--body-background-color);
+    color: var(--background-color);
+    cursor: pointer;
+    color: var(--line-color);
+}

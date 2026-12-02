@@ -1,0 +1,21 @@
+.add-task-button{
+    background-color: var(--button-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    border: none;
+    flex: 1;
+    color: var(--line-color);
+}
+
+.add-task-button:hover{
+    cursor: pointer;
+    background-color: var(--button-color-hover);
+}
+
+.add-task-button:active{
+    background-color: var(--button-color-active);
+}

@@ -1,0 +1,41 @@
+#title-handler{
+    display: flex;
+    height: 10%;
+    width: 80%;
+    position: absolute;
+    top: 1%;
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.main-title{
+    color: var(--line-color);
+}
+
+.theme-button{
+    border: none;
+    background-color: var(--background-color);
+    border-radius: 50%;
+    padding: 10px;
+    color: var(--line-color);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5%;
+    transition: all 0.3s ease;
+}
+
+.theme-button:hover{
+    background-color: var(--line-color);
+    color: var(--background-color);
+    cursor: pointer;
+}
+
+.theme-button svg{
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+}
